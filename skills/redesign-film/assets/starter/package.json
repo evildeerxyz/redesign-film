@@ -1,0 +1,16 @@
+{
+  "name": "redesign-film-starter",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "browser": "node browser.mjs",
+    "preview": "node render.mjs",
+    "film": "node render.mjs --mp4"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

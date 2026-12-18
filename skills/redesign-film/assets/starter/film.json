@@ -1,0 +1,64 @@
+{
+  "viewport": [1200, 750],
+  "before": "before.html",
+  "after": "after.html",
+  "interaction": "selected.html",
+  "target": "run1/name",
+  "intro": 1.25,
+  "scale": [
+    "title",
+    "brand",
+    "nav1",
+    "nav2",
+    "nav3",
+    "summary/distance",
+    "run1/name",
+    "run2/name",
+    "run3/name"
+  ],
+  "via": {
+    "nav1": [230, -1],
+    "nav2": [456, -38],
+    "nav3": [625, -103],
+    "title": [780, 122]
+  },
+  "steps": [
+    {
+      "title": "Navigation",
+      "keys": [
+        "title",
+        "nav1",
+        "nav2",
+        "nav3",
+        "brand",
+        "sidebar",
+        "bar",
+        "profile",
+        "period",
+        "action"
+      ],
+      "focus": "nav1",
+      "label": "The menu moves up",
+      "note": "Three links fit in a single row, leaving more room for the route.",
+      "seconds": 3.5,
+      "side": "top"
+    },
+    {
+      "title": "Weekly totals",
+      "keys": ["summary"],
+      "focus": "summary/distance",
+      "label": "Distance comes first",
+      "note": "One number answers how far you ran this week.",
+      "seconds": 3.8
+    },
+    {
+      "title": "Run history",
+      "keys": ["history", "run3", "run2", "run1"],
+      "focus": "run1/icon",
+      "label": "A route you can recognize",
+      "note": "Each run has its own outline. Pick one to see it on the map.",
+      "seconds": 3.7,
+      "zoom": 1.18
+    }
+  ]
+}

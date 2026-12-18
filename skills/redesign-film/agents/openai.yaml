@@ -1,0 +1,4 @@
+interface:
+  display_name: "Redesign Film"
+  short_description: "Animate a UI redesign into a before-and-after film"
+  default_prompt: "Use $redesign-film to turn these two versions of my interface into a short film with a preview and MP4."
